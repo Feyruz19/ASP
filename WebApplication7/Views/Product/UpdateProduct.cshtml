@@ -1,0 +1,35 @@
+﻿@model WebApplication7.Models.Product
+@{
+	Layout = null;
+}
+
+
+
+@{
+    ViewData["Title"] = "Product Edit";
+}
+
+<h2>Edit to Product</h2>
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="UpdateProduct" method="post">
+            <input type="hidden" asp-for="Id" />
+
+            <div class="form-group">
+                <label asp-for="Name" class="control-label">Product Name</label>
+                <input asp-for="Name" class="form-control" />
+            </div>
+            <br />
+            <div class="form-group">
+                <label asp-for="Price" class="control-label">Price</label>
+                <input asp-for="Price" class="form-control" />
+            </div>
+            <br />
+            <div class="form-group">
+                <button type="submit" class="btn btn-primary">Save</button>
+            </div>
+        </form>
+    </div>
+</div>
